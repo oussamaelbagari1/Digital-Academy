@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    body {
+animation: fadeIn 1s ease-in-out;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+      font-family: serif;
+      background-color: aliceblue;
+    }
+
+    .nav {
+      padding: 1px;
+      background-color: rgb(25, 48, 117);
+      color: white;
+    }
+
+    .nav p {
+      font-style: italic;
+    }
+
+    .list ul {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 30px;
+      list-style: none;
+    }
+
+    .list ul li a {
+      color: white;
+      text-decoration: none;
+    }
+
+    .list ul li a:hover {
+      color: rgb(230, 218, 61);
+
+    }
+
+    .a {
+      border: 1px white solid;
+      background-color: white;
+      width: 85%;
+      margin-top: 1%;
+      margin-bottom: 2%;
+
+
+    }
+
+    .a p {
+      display: inline;
+
+
+    }
+
+    .ZZ {
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+
+    .f {
+      border: 1px white solid;
+      background-color: white;
+      width: 85%;
+      margin-top: 1%;
+      text-align: center;
+      margin-bottom: 2%;
+    }
+
+    .G {
+
+      border: 1px rgb(224, 216, 216) solid;
+      background-color: rgb(236, 227, 227);
+      width: 23%;
+      height: 200px;
+      text-align: center;
+      margin-top: 1%;
+      margin-left: 1%;
+      border-radius: 22px;
+      
+      margin-bottom: 3%;
+     
+    }
+
+    .m {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+
+    }
+
+    .G:hover {
+      transform: translateY(-10px);
+      transition-duration: 500ms;
+      text-align: center;
+       box-shadow: 2px 2px 10px #202020;
+      
+
+    }
+
+    button {
+      background-color: rgb(63, 103, 224);
+      color: white;
+      border-radius: 12px;
+      width: 40%;
+      height: 40px;
+      border: 1px white solid;
+    }
+
+    button:hover {
+      background-color: rgb(22, 41, 97);
+
+    }
+
+    .pl {
+
+      padding-top: 1%;
+      padding-bottom: 1%;
+      margin-bottom: 2%;
+
+      background-color: white;
+      width: 85%;
+
+    }
+
+    .pl table {
+      width: 80%;
+text-align: center;
+      border-collapse: collapse;
+
+
+    }
+    table{
+      height: 140px;
+    }
+
+    .pl table th {
+      color: white;
+      background: rgb(25, 48, 117);
+      ;
+    }
+
+    .in {
+      background-color: white;
+      width: 85%;
+    }
+
+    input {
+      width: 90%;
+
+    }
+
+    input:hover {
+      border-color: rgb(65, 105, 225);
+    }
+
+    label {
+      padding-right: 80%;
+    }
+
+    select {
+      width: 90%;
+      height: 25px;
+      background-color: rgb(212, 208, 208);
+    }
+
+    .mp {
+      background-color: rgb(65, 105, 225);
+      border: 1px solid white;
+      border-radius: 5px;
+      height: 20px;
+      color: white;
+    }
+
+    .select:hover {
+      border-color: rgb(65, 105, 225);
+      ;
+
+    }
+
+    footer {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      margin-top: 2%;
+transition: all 2s ease-in;
+      background-color: rgb(25, 48, 117);
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(-20px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .mp:hover {
+      background-color: rgb(25, 48, 117);
+      ;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="nav">
+    <h1>
+      DIGIAL ACADEMY
+    </h1>
+    <p>Former les développeurs de demain</p>
+    <div class="list">
+      <ul>
+        <li><a href="#">
+            Accueil
+          </a>
+        </li>
+        <li><a href="#">A propos</a> </li>
+        <li>
+          <a href="#">
+            Formations
+          </a>
+        </li>
+        <li>
+          <a href="#">
+            inscription
+          </a>
+        </li>
+        <li>
+          <a href="#">
+            contact
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+  <center>
+    <div class="a">
+      <h3>A propos de nous</h3>
+      <p>DIGITAL ACADEMY EST UN CENTRE SPECIALISER DANS LES FORMATION INFORMATIQUE MODERNES
+      <P class="ZZ">LA QUALITE ET LA PRATIQUE</P>SONT AU COEUR DE NOTRE PEDAGOGIE</p>
+
+    </div>
+  </center>
+  <center>
+    <div class="f">
+      <h3>nos Formations</h3>
+      <div class="m">
+        <div class="G">
+          <p>HTML CSS</p>
+          <h4>HTML & CSS</h4>
+          <p>Creation de site web MODERNES</p>
+          <button>Details</button>
+        </div>
+
+        <div class="G">
+          <p>JAVASCRIPT</p>
+          <h4>JAVASCRIPT</h4>
+          <p>Programmation cote client</p>
+          <button>Details</button>
+        </div>
+        <div class="G">
+          <p>PHP</p>
+          <h4>PHP</h4>
+          <p>Developpemeent web dynamique</p>
+          <button>Details</button>
+        </div>
+        <div class="G">
+          <p>BDD</p>
+          <h4>BASE DE DONNES</h4>
+          <p>Gestion des donner avec MySQL</p>
+          <button>Details</button>
+        </div>
+      </div>
+    </div>
+  </center>
+  <center>
+    <div class="pl">
+      <table border="1" style="border-collapse: collapse;">
+        <tr>
+          <th>
+            FORMATION
+          </th>
+          <th>
+            Dureé
+          </th>
+          <th>
+            Niveau
+          </th>
+          <th>
+            Prix
+          </th>
+        </tr>
+        <tr>
+          <td>
+            HTML & CSS
+          </td>
+          <td>
+            2mois
+          </td>
+          <td>
+            Debutant
+          </td>
+          <td>
+            800dh
+          </td>
+        </tr>
+        <tr>
+          <td>
+            JAVASCRIPT
+          </td>
+          <td>
+            3 mois
+          </td>
+          <td>Intermediare</td>
+          <td>1200 dh</td>
+        </tr>
+
+      </table>
+    </div>
+  </center>
+  <center>
+    <div class="in">
+      <form action="">
+        <label for="">NOM :</label><br>
+        <input type="text" name="" id=""><br><br>
+        <label for="">Prenom :</label><br>
+        <input type="text" name="" id=""><br><br>
+        <label for="">Email :</label><br>
+        <input type="email" name="" id="">
+        <br><br>
+        <label for="">FORMATION</label>
+        <select name="" id="">
+          <option value="">HTML & CSS</option>
+          <option value="">JAVASCRIPT</option>
+          <option value="">BASE DE DONNES</option>
+          <opt>PHP</opt>
+        </select> <br> <br>
+        <input class="mp" type="submit" value="S inscription">
+      </form>
+    </div>
+  </center>
+  <footer>
+    <p> &COPY;2025 DIGITAL ACADEMIE</p>
+  </footer>
+  <div class="mon-element"></div>
+</body>
+
+</html>
